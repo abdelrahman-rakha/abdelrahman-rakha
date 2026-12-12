@@ -6,9 +6,11 @@
 
 ## About me
 
-- 📊 Building a data analysis portfolio: cleaning the data first, then pulling out the numbers that actually matter.
-- 🧠 Published a **supermarket sales analysis** — 1,000 invoices, three branches, Python plus a Power BI dashboard.
-- 📚 Documenting each project here as I finish it.
+I'm a data analyst who enjoys turning raw data into clear answers. I work with sales and business data: cleaning it, building KPIs, and finding what drives profit and loss.
+
+- 🛠 Tools: Excel · Power BI · Power Query · Power Pivot · DAX · Python (Pandas) · SQL
+- 📊 Currently: building my data analysis portfolio
+- 📫 Reach me: [LinkedIn](https://www.linkedin.com/in/abdelrahman-rakha-1b2b32407)
 
 ## Projects
 
