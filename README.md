@@ -24,3 +24,8 @@ Analysis of a market store dataset. Cleaning is finished; I'm now on the actual 
 An Arabic web app for daily, weekly, monthly and yearly goals, plus free-form planning. Data lives in the browser and survives a refresh, with a one-click backup export.
 
 [abdelrahman-2027.surge.sh](https://abdelrahman-2027.surge.sh) · `Status: live`
+
+## Tools
+
+- **Data analysis:** Python, Excel
+- **Dashboards:** Power BI
