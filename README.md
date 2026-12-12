@@ -7,17 +7,17 @@
 ## About me
 
 - 📊 Building a data analysis portfolio: cleaning the data first, then pulling out the numbers that actually matter.
-- 🧠 Currently deep in a **market store dataset** — cleaning is done, and I'm working through the analysis.
+- 🧠 Published a **supermarket sales analysis** — 1,000 invoices, three branches, Python plus a Power BI dashboard.
 - 🌍 Based in Egypt.
 - 📚 Documenting each project here as I finish it.
 
 ## Projects
 
-### Market store sales analysis
+### Supermarket sales analysis
 
-Analysis of a market store dataset. Cleaning is finished; I'm now on the actual analysis — top-performing products, seasonality, and comparing branches.
+1,000 supermarket invoices from three branches, January–March 2019. Which branch actually leads and why, how flat the product mix is, what members spend differently, and whether the rating says anything about revenue. Python for the analysis, four charts, and a Power BI dashboard of the same data.
 
-`Status: in progress`
+[Repository](https://github.com/abdelrahman-rakha/supermarket-sales-analysis) · `Status: published`
 
 ### Personal planning app
 
