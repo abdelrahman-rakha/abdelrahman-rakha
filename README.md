@@ -8,7 +8,6 @@
 
 - 📊 Building a data analysis portfolio: cleaning the data first, then pulling out the numbers that actually matter.
 - 🧠 Published a **supermarket sales analysis** — 1,000 invoices, three branches, Python plus a Power BI dashboard.
-- 🌍 Based in Egypt.
 - 📚 Documenting each project here as I finish it.
 
 ## Projects
